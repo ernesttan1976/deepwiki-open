@@ -7,7 +7,7 @@ services:
       dockerfile: Dockerfile
     ports:
       - "${PORT:-8001}:${PORT:-8001}"  # API port
-      - "3020:3020"  # Next.js port
+      - "3020:3000"  # Next.js port - External 3020 -> Internal 3000
     env_file:
       - .env
     environment:
